@@ -1,3 +1,3 @@
-AUTHOR = "Lera"
+AUTHOR = "Nastya"
 # Добавлено новое поле
-AUTHOR = "Lera"
+AUTHOR = "Nastya"
